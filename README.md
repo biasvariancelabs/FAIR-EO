@@ -4,7 +4,7 @@
 **Bias Variance Labs**
 
 <br>
-<a href="https://github.com/biasvariancelabs/aitlas"><img src="https://img.shields.io/badge/AiTLAS-2.0.2-1C6B73"></a>
+<a href="https://github.com/biasvariancelabs/aitlas"><img src="https://img.shields.io/badge/AiTLAS-2.0.3-1C6B73"></a>
 <a href="https://eodata.bvlabs.ai/ai4eo/#/data"><img src="https://img.shields.io/badge/FAIR--EO%20Hub-dataset%20metadata-E8961E"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue"></a>
 </div>
@@ -25,7 +25,7 @@ EO datasets come in many formats, with different label conventions and often wit
 
 ## Installation
 
-AiTLAS needs Python 3.12. Clone the repository and install the requirements, which pin AiTLAS 2.0.2 and bring PyTorch and the other dependencies with it:
+AiTLAS needs Python 3.12. Clone the repository and install the requirements, which pin AiTLAS 2.0.3 and bring PyTorch and the other dependencies with it:
 
 ```bash
 git clone https://github.com/biasvariancelabs/FAIR-EO.git
