@@ -1,0 +1,1238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:vann="http://purl.org/vocab/vann/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:feo="http://w3id.org/fair-eo#"
+  xmlns:dct="http://purl.org/dc/terms/"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:it6="http://data.europa.eu/it6/"
+>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#hasResourceEstimate">
+    <rdfs:label xml:lang="en">has resource estimate</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#ResourceEstimate"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="http://data.europa.eu/it6/OutputFilePrediction">
+    <rdfs:label xml:lang="en">Output File Prediction</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#NumberOfClasses">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://w3id.org/fair-eo#EvaluationMeasureScheme">
+        <skos:prefLabel xml:lang="en">FAIR-EO evaluation measures</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">Number of classes</skos:prefLabel>
+    <skos:notation>classes</skos:notation>
+    <rdfs:comment xml:lang="en">Count of classes evaluated (reported as a metric by the detection pipeline).</rdfs:comment>
+  </it6:EvaluationMeasure>
+  <feo:ModelType rdf:about="http://w3id.org/fair-eo#Traditional">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://w3id.org/fair-eo#ModelTypeScheme">
+        <skos:prefLabel xml:lang="en">Model types</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">Traditional</skos:prefLabel>
+    <skos:notation>Traditional</skos:notation>
+  </feo:ModelType>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#artifactPath">
+    <rdfs:label xml:lang="en">artifact path</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Artifact"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasDependency">
+    <rdfs:label xml:lang="en">has dependency</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Flow"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/Library"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#hasLearningType">
+    <rdfs:label xml:lang="en">has learning type</rdfs:label>
+    <rdfs:subPropertyOf>
+      <owl:ObjectProperty rdf:about="http://www.w3.org/ns/mls#hasLearningMethodType">
+        <rdfs:label xml:lang="en">has learning method type</rdfs:label>
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/mls#"/>
+      </owl:ObjectProperty>
+    </rdfs:subPropertyOf>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#LearningType"/>
+    <rdfs:comment xml:lang="en">Pre-training paradigm (contrastive, MiM, ...); foundation-model specific.</rdfs:comment>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#batchSize">
+    <rdfs:label xml:lang="en">batch size</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#availableInAiTLAS">
+    <rdfs:label xml:lang="en">available in AiTLAS</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </owl:DatatypeProperty>
+  <skos:ConceptScheme rdf:about="http://w3id.org/fair-eo#ModelFamilyScheme">
+    <skos:prefLabel xml:lang="en">Foundation-model families</skos:prefLabel>
+    <rdfs:comment xml:lang="en">Concepts populated from the foundation-model spreadsheet (SatMAE, MoCo, DINO, Prithvi, ...).</rdfs:comment>
+  </skos:ConceptScheme>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#hasArchitecture">
+    <rdfs:label xml:lang="en">has architecture</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#Architecture"/>
+    <rdfs:comment xml:lang="en">Backbone/architecture. Note: for traditional models Backbone == Architecture.</rdfs:comment>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#modelCategory">
+    <rdfs:label xml:lang="en">model category</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#ModelType"/>
+    <rdfs:comment xml:lang="en">Traditional vs Foundation model (priority-list 'Model Type').</rdfs:comment>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#codeRepository">
+    <rdfs:label xml:lang="en">code repository</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://purl.org/ai4qc#has_task">
+    <rdfs:label xml:lang="en">has task</rdfs:label>
+    <rdfs:domain rdf:resource="http://purl.org/ai4qc#AI_TrainingDataset"/>
+    <rdfs:range rdf:resource="http://purl.org/ai4qc#AI_Task"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#forwardPassTime">
+    <rdfs:label xml:lang="en">forward-pass time (s)</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#ResourceEstimate"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://purl.org/ai4qc#algorithm">
+    <rdfs:label xml:lang="en">algorithm</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#numberOfImages">
+    <rdfs:label xml:lang="en">number of images</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EOImageDataset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <skos:closeMatch>
+      <owl:DatatypeProperty rdf:about="http://purl.org/ai4qc#amountOfTrainingData">
+        <rdfs:label xml:lang="en">amount of training data</rdfs:label>
+        <rdfs:domain rdf:resource="http://purl.org/ai4qc#AI_TrainingDataset"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+      </owl:DatatypeProperty>
+    </skos:closeMatch>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#appliesToTaskType">
+    <rdfs:label xml:lang="en">applies to task type</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/EvaluationMeasure"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/TaskType"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#runTime">
+    <rdfs:label xml:lang="en">run time (s)</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#ResourceEstimate"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </owl:DatatypeProperty>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#MeanAveragePrecision">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#EvaluationMeasureScheme"/>
+    <skos:prefLabel xml:lang="en">Mean average precision (mAP)</skos:prefLabel>
+    <skos:notation>mAP</skos:notation>
+    <skos:notation>map</skos:notation>
+    <feo:appliesToTaskType>
+      <it6:TaskType rdf:about="http://w3id.org/fair-eo#ObjectDetection">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://w3id.org/fair-eo#TaskTypeScheme"/>
+        <skos:prefLabel xml:lang="en">Object detection</skos:prefLabel>
+        <skos:notation>object_detection</skos:notation>
+        <skos:definition xml:lang="en">Bounding-box prediction.</skos:definition>
+        <skos:altLabel xml:lang="en">Object Detection</skos:altLabel>
+        <skos:altLabel xml:lang="en">object detection</skos:altLabel>
+      </it6:TaskType>
+    </feo:appliesToTaskType>
+  </it6:EvaluationMeasure>
+  <owl:Class rdf:about="http://data.europa.eu/it6/OutputFileDescription">
+    <rdfs:label xml:lang="en">Output File Description</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#gflops">
+    <rdfs:label xml:lang="en">GFLOPs (forward pass)</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#ResourceEstimate"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://purl.org/ai4qc#labeler">
+    <rdfs:label xml:lang="en">labeler</rdfs:label>
+    <rdfs:range rdf:resource="http://purl.org/ai4qc#AI_Labeler"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/runnedOn">
+    <rdfs:label xml:lang="en">runned on</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="http://data.europa.eu/it6/Prediction">
+    <rdfs:label xml:lang="en">Prediction</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#value">
+    <rdfs:label xml:lang="en">value</rdfs:label>
+    <rdfs:subPropertyOf>
+      <owl:DatatypeProperty rdf:about="http://www.w3.org/ns/dqv#value">
+        <rdfs:label xml:lang="en">value</rdfs:label>
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/dqv#"/>
+      </owl:DatatypeProperty>
+    </rdfs:subPropertyOf>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EvaluationResult"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </owl:DatatypeProperty>
+  <feo:ObjectScale rdf:about="http://w3id.org/fair-eo#SmallObjects">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://w3id.org/fair-eo#ObjectScaleScheme">
+        <skos:prefLabel xml:lang="en">Object scales</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">Small</skos:prefLabel>
+    <skos:notation>small</skos:notation>
+  </feo:ObjectScale>
+  <feo:Aggregation rdf:about="http://w3id.org/fair-eo#PerClass">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://w3id.org/fair-eo#AggregationScheme">
+        <skos:prefLabel xml:lang="en">Metric aggregations</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">Per class</skos:prefLabel>
+    <skos:notation>per_class</skos:notation>
+  </feo:Aggregation>
+  <feo:InputModality rdf:about="http://w3id.org/fair-eo#Vegetation">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://w3id.org/fair-eo#InputModalityScheme">
+        <skos:prefLabel xml:lang="en">Input modalities</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">Vegetation</skos:prefLabel>
+    <skos:notation>Vegetation</skos:notation>
+  </feo:InputModality>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#sourceGitCommit">
+    <rdfs:label xml:lang="en">source git commit</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <it6:TaskType rdf:about="http://w3id.org/fair-eo#MulticlassClassification">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://w3id.org/fair-eo#TaskTypeScheme">
+        <skos:prefLabel xml:lang="en">FAIR-EO EO task types</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">Multiclass classification</skos:prefLabel>
+    <skos:notation>multiclass_classification</skos:notation>
+    <skos:broader>
+      <it6:TaskType rdf:about="http://w3id.org/fair-eo#Classification">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://w3id.org/fair-eo#TaskTypeScheme"/>
+        <skos:prefLabel xml:lang="en">Classification</skos:prefLabel>
+        <skos:notation>Classification</skos:notation>
+        <skos:altLabel xml:lang="en">image classification</skos:altLabel>
+        <skos:altLabel xml:lang="en">scene classification</skos:altLabel>
+      </it6:TaskType>
+    </skos:broader>
+  </it6:TaskType>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#IoU">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#EvaluationMeasureScheme"/>
+    <skos:prefLabel xml:lang="en">Intersection over Union (IoU)</skos:prefLabel>
+    <skos:notation>IOU</skos:notation>
+    <feo:appliesToTaskType>
+      <it6:TaskType rdf:about="http://w3id.org/fair-eo#SemanticSegmentation">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://w3id.org/fair-eo#TaskTypeScheme"/>
+        <skos:prefLabel xml:lang="en">Semantic segmentation</skos:prefLabel>
+        <skos:notation>semantic_segmentation</skos:notation>
+        <skos:definition xml:lang="en">Per-pixel mask prediction.</skos:definition>
+        <skos:broader rdf:resource="http://w3id.org/fair-eo#Segmentation"/>
+        <skos:altLabel xml:lang="en">Segmentation</skos:altLabel>
+        <skos:altLabel xml:lang="en">semantic segmentation</skos:altLabel>
+      </it6:TaskType>
+    </feo:appliesToTaskType>
+    <feo:appliesToTaskType>
+      <it6:TaskType rdf:about="http://w3id.org/fair-eo#ChangeDetection">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://w3id.org/fair-eo#TaskTypeScheme"/>
+        <skos:prefLabel xml:lang="en">Change detection</skos:prefLabel>
+        <skos:notation>change_detection</skos:notation>
+        <skos:definition xml:lang="en">Mask of where change occurs between acquisitions.</skos:definition>
+        <skos:altLabel xml:lang="en">Change Detection</skos:altLabel>
+        <skos:altLabel xml:lang="en">change detection</skos:altLabel>
+      </it6:TaskType>
+    </feo:appliesToTaskType>
+  </it6:EvaluationMeasure>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#inAiTLASBenchmarkArena">
+    <rdfs:label xml:lang="en">in AiTLAS Benchmark Arena</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </owl:DatatypeProperty>
+  <owl:Ontology rdf:about="http://w3id.org/fair-eo">
+    <dct:title xml:lang="en">FAIR-EO ontology</dct:title>
+    <dct:description xml:lang="en">An ontology-based schema for semantic annotation of FAIR, Open and AI-ready Earth Observation resources: datasets, ML models, pipelines (flows), runs and evaluation results. Extends MLDCAT-AP 2.0 with an EO-dataset layer and EO ML controlled vocabularies, and a reified evaluation-result layer for run metrics.</dct:description>
+    <owl:versionInfo>1.0</owl:versionInfo>
+    <dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <vann:preferredNamespacePrefix>feo</vann:preferredNamespacePrefix>
+    <vann:preferredNamespaceUri>http://w3id.org/fair-eo#</vann:preferredNamespaceUri>
+    <rdfs:seeAlso rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Ontology>
+  <owl:Class rdf:about="http://data.europa.eu/it6/TaskCollection">
+    <rdfs:label xml:lang="en">Task Collection</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#availableInTorchvision">
+    <rdfs:label xml:lang="en">available in Torchvision</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#hasMeasure">
+    <rdfs:label xml:lang="en">has measure</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EvaluationResult"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/EvaluationMeasure"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://www.w3.org/ns/sosa/hosts">
+    <rdfs:label xml:lang="en">hosts</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Platform"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
+  </owl:ObjectProperty>
+  <feo:DataSplit rdf:about="http://w3id.org/fair-eo#ValidationSplit">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://w3id.org/fair-eo#SplitScheme">
+        <skos:prefLabel xml:lang="en">Data splits</skos:prefLabel>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">Validation</skos:prefLabel>
+    <skos:notation>val</skos:notation>
+    <skos:notation>validation</skos:notation>
+  </feo:DataSplit>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#paper">
+    <rdfs:label xml:lang="en">paper</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://purl.org/spar/biro/BibliographicReference"/>
+  </owl:ObjectProperty>
+  <it6:TaskType rdf:about="http://w3id.org/fair-eo#UnsupervisedClassification">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#TaskTypeScheme"/>
+    <skos:prefLabel xml:lang="en">Unsupervised classification</skos:prefLabel>
+    <skos:notation>unsupervised_classification</skos:notation>
+    <skos:definition xml:lang="en">Grouping samples into classes without labeled training data.</skos:definition>
+    <skos:broader>
+      <it6:TaskType rdf:about="http://w3id.org/fair-eo#UnsupervisedLearning">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://w3id.org/fair-eo#TaskTypeScheme"/>
+        <skos:prefLabel xml:lang="en">Unsupervised learning</skos:prefLabel>
+        <skos:notation>unsupervised_learning</skos:notation>
+        <skos:definition xml:lang="en">Learning from unlabeled data, without ground-truth labels.</skos:definition>
+        <skos:altLabel xml:lang="en">unsupervised learning</skos:altLabel>
+      </it6:TaskType>
+    </skos:broader>
+    <skos:altLabel xml:lang="en">Unsupervised Classification</skos:altLabel>
+    <skos:altLabel xml:lang="en">unsupervised classification</skos:altLabel>
+  </it6:TaskType>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#imageSize">
+    <rdfs:label xml:lang="en">image size</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EOImageDataset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:equivalentProperty>
+      <owl:DatatypeProperty rdf:about="http://purl.org/ai4qc#image_size">
+        <rdfs:label xml:lang="en">image size</rdfs:label>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+      </owl:DatatypeProperty>
+    </owl:equivalentProperty>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#pythonLibrary">
+    <rdfs:label xml:lang="en">python library</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#hasLabel">
+    <rdfs:label xml:lang="en">has label</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/hasPart"/>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EOLabelSet"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#EOLabel"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#isResumableFrom">
+    <rdfs:label xml:lang="en">is resumable from</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Checkpoint"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Organization">
+    <rdfs:label xml:lang="en">Organization</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasPrediction">
+    <rdfs:label xml:lang="en">has prediction</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#maxEpochs">
+    <rdfs:label xml:lang="en">max epochs</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://purl.org/ai4qc#statisticsInfo">
+    <rdfs:label xml:lang="en">statistics info</rdfs:label>
+    <rdfs:range rdf:resource="http://purl.org/ai4qc#Statistic"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#runName">
+    <rdfs:label xml:lang="en">run name</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/validatedOn">
+    <rdfs:label xml:lang="en">validated on</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://purl.org/ai4qc#dataSource">
+    <rdfs:label xml:lang="en">data source</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#iouThreshold">
+    <rdfs:label xml:lang="en">IoU threshold</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EvaluationResult"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    <rdfs:comment xml:lang="en">e.g. 0.50 for map_50, 0.75 for map_75.</rdfs:comment>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasEvaluationMeasure">
+    <rdfs:label xml:lang="en">has evaluation measure</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Task"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/EvaluationMeasure"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#onDataset">
+    <rdfs:label xml:lang="en">on dataset</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <rdfs:comment xml:lang="en">Convenience link from a run to the dataset it used; formally Run -&gt; hasTask -&gt; Task -&gt; hasSourceData -&gt; Dataset.</rdfs:comment>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#labelName">
+    <rdfs:label xml:lang="en">label name</rdfs:label>
+    <rdfs:subPropertyOf rdf:resource="http://purl.org/dc/terms/title"/>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EOLabel"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#experimentId">
+    <rdfs:label xml:lang="en">experiment id</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#supportsTaskType">
+    <rdfs:label xml:lang="en">supports task type</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/TaskType"/>
+    <rdfs:comment xml:lang="en">Downstream tasks the method targets.</rdfs:comment>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasFlow">
+    <rdfs:label xml:lang="en">has flow</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/Flow"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://purl.org/ai4qc#metricsInLIT">
+    <rdfs:label xml:lang="en">metrics in literature</rdfs:label>
+    <rdfs:range rdf:resource="http://purl.org/ai4qc#AI_MetricsInLiterature"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:ObjectProperty>
+  <feo:InputModality rdf:about="http://w3id.org/fair-eo#TimeSeriesInput">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#InputModalityScheme"/>
+    <skos:prefLabel xml:lang="en">Time series</skos:prefLabel>
+    <skos:notation>Time series</skos:notation>
+  </feo:InputModality>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#lifecycleStage">
+    <rdfs:label xml:lang="en">lifecycle stage</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/fineTunedFrom">
+    <rdfs:label xml:lang="en">fine tuned from</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://purl.org/ai4qc#band">
+    <rdfs:label xml:lang="en">band</rdfs:label>
+    <rdfs:range rdf:resource="http://purl.org/ai4qc#Band"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:ObjectProperty>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#Kappa">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#EvaluationMeasureScheme"/>
+    <skos:prefLabel xml:lang="en">Cohen's kappa</skos:prefLabel>
+    <skos:notation>Kappa metric</skos:notation>
+    <skos:notation>Kappa</skos:notation>
+  </it6:EvaluationMeasure>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#hasModelFamily">
+    <rdfs:label xml:lang="en">has model family</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#ModelFamily"/>
+    <rdfs:comment xml:lang="en">Foundation-model family (SatMAE, MoCo, DINO, Prithvi, ...).</rdfs:comment>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#flopsInputShape">
+    <rdfs:label xml:lang="en">FLOPs input shape</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#ResourceEstimate"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Input tensor shape used for the FLOPs estimate, e.g. '3x256x256'.</rdfs:comment>
+  </owl:DatatypeProperty>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#MeanAverageRecall">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#EvaluationMeasureScheme"/>
+    <skos:prefLabel xml:lang="en">Mean average recall (mAR)</skos:prefLabel>
+    <skos:notation>mar</skos:notation>
+    <feo:appliesToTaskType rdf:resource="http://w3id.org/fair-eo#ObjectDetection"/>
+  </it6:EvaluationMeasure>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasParameterSetting">
+    <rdfs:label xml:lang="en">has parameter setting</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/ParameterSetting"/>
+  </owl:ObjectProperty>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#Precision">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#EvaluationMeasureScheme"/>
+    <skos:prefLabel xml:lang="en">Precision</skos:prefLabel>
+    <skos:notation>Precision</skos:notation>
+  </it6:EvaluationMeasure>
+  <feo:InputModality rdf:about="http://w3id.org/fair-eo#RGB">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#InputModalityScheme"/>
+    <skos:prefLabel xml:lang="en">RGB</skos:prefLabel>
+    <skos:notation>RGB</skos:notation>
+  </feo:InputModality>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#hasLabelSet">
+    <rdfs:label xml:lang="en">has label set</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EODataset"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#EOLabelSet"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/trainedOn">
+    <rdfs:label xml:lang="en">trained on</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+  </owl:ObjectProperty>
+  <feo:InputModality rdf:about="http://w3id.org/fair-eo#Geolocation">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#InputModalityScheme"/>
+    <skos:prefLabel xml:lang="en">Geolocation</skos:prefLabel>
+    <skos:notation>Geolocation</skos:notation>
+  </feo:InputModality>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasUploader">
+    <rdfs:label xml:lang="en">has uploader</rdfs:label>
+    <rdfs:range rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#availableInGitHub">
+    <rdfs:label xml:lang="en">available on GitHub</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person">
+    <rdfs:label xml:lang="en">Person</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#EOTask">
+    <rdfs:label xml:lang="en">EO Task</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://data.europa.eu/it6/Task"/>
+    <rdfs:comment xml:lang="en">A machine-learning task defined over an EO dataset.</rdfs:comment>
+    <skos:closeMatch rdf:resource="http://ontodm.example/data-mining-task"/>
+    <skos:closeMatch rdf:resource="http://purl.org/ai4qc#AI_EOTask"/>
+  </owl:Class>
+  <feo:Aggregation rdf:about="http://w3id.org/fair-eo#Macro">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#AggregationScheme"/>
+    <skos:prefLabel xml:lang="en">Macro</skos:prefLabel>
+    <skos:notation>Macro</skos:notation>
+  </feo:Aggregation>
+  <skos:ConceptScheme rdf:about="http://w3id.org/fair-eo#ArchitectureScheme">
+    <skos:prefLabel xml:lang="en">Model architectures / backbones</skos:prefLabel>
+    <rdfs:comment xml:lang="en">Concepts populated from the AiTLAS model spreadsheets (ResNet, ViT, U-Net, DeepLab, ...).</rdfs:comment>
+  </skos:ConceptScheme>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#availableInTimm">
+    <rdfs:label xml:lang="en">available in Timm</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </owl:DatatypeProperty>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#HammingLoss">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#EvaluationMeasureScheme"/>
+    <skos:prefLabel xml:lang="en">Hamming loss</skos:prefLabel>
+    <skos:notation>hamming_loss</skos:notation>
+    <feo:appliesToTaskType>
+      <it6:TaskType rdf:about="http://w3id.org/fair-eo#MultilabelClassification">
+        <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+        <skos:inScheme rdf:resource="http://w3id.org/fair-eo#TaskTypeScheme"/>
+        <skos:prefLabel xml:lang="en">Multilabel classification</skos:prefLabel>
+        <skos:notation>multilabel_classification</skos:notation>
+        <skos:broader rdf:resource="http://w3id.org/fair-eo#Classification"/>
+      </it6:TaskType>
+    </feo:appliesToTaskType>
+  </it6:EvaluationMeasure>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#runId">
+    <rdfs:label xml:lang="en">run id</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasSourceData">
+    <rdfs:label xml:lang="en">has source data</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Task"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+  </owl:ObjectProperty>
+  <it6:TaskType rdf:about="http://w3id.org/fair-eo#TimeSeries">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#TaskTypeScheme"/>
+    <skos:prefLabel xml:lang="en">Time series</skos:prefLabel>
+    <skos:notation>Time Series</skos:notation>
+  </it6:TaskType>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#head">
+    <rdfs:label xml:lang="en">head</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Decoder/head (foundation-model specific).</rdfs:comment>
+  </owl:DatatypeProperty>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#Accuracy">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#EvaluationMeasureScheme"/>
+    <skos:prefLabel xml:lang="en">Accuracy</skos:prefLabel>
+    <skos:notation>Accuracy</skos:notation>
+  </it6:EvaluationMeasure>
+  <owl:Class rdf:about="http://purl.org/ai4qc#AI_LabelingProcedure">
+    <rdfs:label xml:lang="en">Labeling Procedure</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/FlowParameter">
+    <rdfs:label xml:lang="en">Flow Parameter</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <feo:Aggregation rdf:about="http://w3id.org/fair-eo#Weighted">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#AggregationScheme"/>
+    <skos:prefLabel xml:lang="en">Weighted</skos:prefLabel>
+    <skos:notation>Weighted</skos:notation>
+  </feo:Aggregation>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#modelType">
+    <rdfs:label xml:lang="en">model type</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Model architecture name (MLflow 'model_type' tag), e.g. AlexNet, ATSS, BIT.</rdfs:comment>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#supportsTimeSeries">
+    <rdfs:label xml:lang="en">supports time series</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#numWorkers">
+    <rdfs:label xml:lang="en">num workers</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#Recall">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#EvaluationMeasureScheme"/>
+    <skos:prefLabel xml:lang="en">Recall</skos:prefLabel>
+    <skos:notation>Recall</skos:notation>
+  </it6:EvaluationMeasure>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#spatialResolution">
+    <rdfs:label xml:lang="en">spatial resolution</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EODataset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:seeAlso rdf:resource="http://www.w3.org/ns/dcat#spatialResolutionInMeters"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://purl.org/ai4qc#taskType">
+    <rdfs:label xml:lang="en">task type</rdfs:label>
+    <rdfs:domain rdf:resource="http://purl.org/ai4qc#AI_Task"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#objectScale">
+    <rdfs:label xml:lang="en">object scale</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EvaluationResult"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#ObjectScale"/>
+    <rdfs:comment xml:lang="en">e.g. small/medium/large for map_small, mar_medium.</rdfs:comment>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://purl.org/ai4qc#scope">
+    <rdfs:label xml:lang="en">scope</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:DatatypeProperty>
+  <feo:InputModality rdf:about="http://w3id.org/fair-eo#LULC">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#InputModalityScheme"/>
+    <skos:prefLabel xml:lang="en">LULC</skos:prefLabel>
+    <skos:notation>LULC</skos:notation>
+  </feo:InputModality>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#PhysicalProperty">
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+    <rdfs:label xml:lang="en">Physical Property</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#isAbout">
+    <rdfs:label xml:lang="en">is about</rdfs:label>
+    <rdfs:comment xml:lang="en">EO dataset is about an observable property; EO task is about an EO dataset (Fig.1).</rdfs:comment>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#OptimiserWeights">
+    <rdfs:subClassOf rdf:resource="http://w3id.org/fair-eo#Artifact"/>
+    <rdfs:label xml:lang="en">Optimiser Weights</rdfs:label>
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="http://purl.org/ai4qc#has_class">
+    <rdfs:label xml:lang="en">has class</rdfs:label>
+    <rdfs:range rdf:resource="http://purl.org/ai4qc#AI_class"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#hasBackboneVariant">
+    <rdfs:label xml:lang="en">backbone variant</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">e.g. resnet18, resnet50, ViT-B, ViT-L.</rdfs:comment>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://purl.org/ai4qc#numberOfClasses">
+    <rdfs:label xml:lang="en">number of classes</rdfs:label>
+    <rdfs:domain rdf:resource="http://purl.org/ai4qc#AI_TrainingDataset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasProvider">
+    <rdfs:label xml:lang="en">has provider</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+    <rdfs:range rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
+  </owl:ObjectProperty>
+  <feo:DataSplit rdf:about="http://w3id.org/fair-eo#TrainSplit">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#SplitScheme"/>
+    <skos:prefLabel xml:lang="en">Train</skos:prefLabel>
+    <skos:notation>train</skos:notation>
+  </feo:DataSplit>
+  <owl:ObjectProperty rdf:about="http://purl.org/ai4qc#labeling">
+    <rdfs:label xml:lang="en">labeling</rdfs:label>
+    <rdfs:range rdf:resource="http://purl.org/ai4qc#AI_Labeling"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#runStatus">
+    <rdfs:label xml:lang="en">run status</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasEstimationProcedure">
+    <rdfs:label xml:lang="en">has estimation procedure</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Task"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/EstimationProcedure"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#hasArtifact">
+    <rdfs:label xml:lang="en">has artifact</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#Artifact"/>
+  </owl:ObjectProperty>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#F1Score">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#EvaluationMeasureScheme"/>
+    <skos:prefLabel xml:lang="en">F1 score</skos:prefLabel>
+    <skos:notation>F1_score</skos:notation>
+  </it6:EvaluationMeasure>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#onSplit">
+    <rdfs:label xml:lang="en">on split</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EvaluationResult"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#DataSplit"/>
+  </owl:ObjectProperty>
+  <skos:ConceptScheme rdf:about="http://w3id.org/fair-eo#LearningTypeScheme">
+    <skos:prefLabel xml:lang="en">Learning / pre-training types</skos:prefLabel>
+    <rdfs:comment xml:lang="en">Concepts populated from the foundation-model spreadsheet (Contrastive, MiM, SSL, ...).</rdfs:comment>
+  </skos:ConceptScheme>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#sourceName">
+    <rdfs:label xml:lang="en">source name</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#bestEpoch">
+    <rdfs:label xml:lang="en">best epoch</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#learningRate">
+    <rdfs:label xml:lang="en">learning rate</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#hasEvaluationResult">
+    <rdfs:label xml:lang="en">has evaluation result</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#EvaluationResult"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/testedOn">
+    <rdfs:label xml:lang="en">tested on</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#targetOutput">
+    <rdfs:label xml:lang="en">target output</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Task"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#TargetOutput"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#maxDetections">
+    <rdfs:label xml:lang="en">max detections</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EvaluationResult"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:comment xml:lang="en">e.g. 1/10/100 for mar_1, mar_10, mar_100.</rdfs:comment>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#priority">
+    <rdfs:label xml:lang="en">benchmark priority</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <rdfs:comment xml:lang="en">Benchmarking priority tier (1 = highest), from the priority list.</rdfs:comment>
+  </owl:DatatypeProperty>
+  <feo:InputModality rdf:about="http://w3id.org/fair-eo#MultiHyperspectral">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#InputModalityScheme"/>
+    <skos:prefLabel xml:lang="en">Multi- or hyperspectral</skos:prefLabel>
+    <skos:notation>Multi- or hyperspectral</skos:notation>
+  </feo:InputModality>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#pretrainedOn">
+    <rdfs:label xml:lang="en">pretrained on</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <rdfs:comment xml:lang="en">Dataset a model was pre-trained on before fine-tuning (red in Diagram A).</rdfs:comment>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/distribution">
+    <rdfs:label xml:lang="en">distribution</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <owl:equivalentProperty rdf:resource="http://www.w3.org/ns/dcat#distribution"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasTaskType">
+    <rdfs:label xml:lang="en">has task type</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Task"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/TaskType"/>
+  </owl:ObjectProperty>
+  <feo:ObjectScale rdf:about="http://w3id.org/fair-eo#LargeObjects">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#ObjectScaleScheme"/>
+    <skos:prefLabel xml:lang="en">Large</skos:prefLabel>
+    <skos:notation>large</skos:notation>
+  </feo:ObjectScale>
+  <owl:ObjectProperty rdf:about="http://purl.org/ai4qc#literature_metric">
+    <rdfs:label xml:lang="en">literature metric</rdfs:label>
+    <rdfs:range rdf:resource="http://purl.org/ai4qc#LiteratureMetric"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#hasAggregation">
+    <rdfs:label xml:lang="en">has aggregation</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EvaluationResult"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#Aggregation"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#pretrainingDataset">
+    <rdfs:label xml:lang="en">pretraining dataset</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <rdfs:comment xml:lang="en">Dataset the released weights were pre-trained on (ImageNet, fMoW, EuroSAT, ...).</rdfs:comment>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#artifactURI">
+    <rdfs:label xml:lang="en">artifact URI</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#weightsSource">
+    <rdfs:label xml:lang="en">weights source</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:comment xml:lang="en">Where weights are hosted (Hugging Face, Zenodo, ...).</rdfs:comment>
+  </owl:DatatypeProperty>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#TopNAccuracy">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#EvaluationMeasureScheme"/>
+    <skos:prefLabel xml:lang="en">Top-N accuracy</skos:prefLabel>
+    <skos:notation>TopN</skos:notation>
+  </it6:EvaluationMeasure>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#volumeInMB">
+    <rdfs:label xml:lang="en">volume in MB</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#acceptsInput">
+    <rdfs:label xml:lang="en">accepts input</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#InputModality"/>
+    <rdfs:comment xml:lang="en">Input modalities the method consumes (RGB, SAR, multispectral, ...).</rdfs:comment>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="http://data.europa.eu/it6/PredictionFeature">
+    <rdfs:label xml:lang="en">Prediction Feature</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#Top1Accuracy">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#EvaluationMeasureScheme"/>
+    <skos:prefLabel xml:lang="en">Top-1 accuracy</skos:prefLabel>
+    <skos:notation>Top1</skos:notation>
+  </it6:EvaluationMeasure>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasFeature">
+    <rdfs:label xml:lang="en">has feature</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/Feature"/>
+  </owl:ObjectProperty>
+  <owl:AnnotationProperty rdf:about="http://purl.org/ai4qc#licenseLabel">
+    <rdfs:label xml:lang="en">license label</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:AnnotationProperty>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#MetricsLog">
+    <rdfs:subClassOf rdf:resource="http://w3id.org/fair-eo#Artifact"/>
+    <rdfs:label xml:lang="en">Metrics Log</rdfs:label>
+    <rdfs:comment xml:lang="en">A TensorBoard/event log of metrics recorded during the run.</rdfs:comment>
+  </owl:Class>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#runType">
+    <rdfs:label xml:lang="en">run type</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#ModelWeights">
+    <rdfs:subClassOf rdf:resource="http://w3id.org/fair-eo#Artifact"/>
+    <rdfs:label xml:lang="en">Model Weights</rdfs:label>
+  </owl:Class>
+  <it6:EvaluationMeasure rdf:about="http://w3id.org/fair-eo#ROCAUC">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#EvaluationMeasureScheme"/>
+    <skos:prefLabel xml:lang="en">ROC AUC</skos:prefLabel>
+    <skos:notation>ROC_AUC</skos:notation>
+  </it6:EvaluationMeasure>
+  <feo:InputModality rdf:about="http://w3id.org/fair-eo#Topography">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#InputModalityScheme"/>
+    <skos:prefLabel xml:lang="en">Topography</skos:prefLabel>
+    <skos:notation>Topography</skos:notation>
+  </feo:InputModality>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasParameter">
+    <rdfs:label xml:lang="en">has parameter</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/EstimationProcedure"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/Parameter"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasVariation">
+    <rdfs:label xml:lang="en">has variation</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+  </owl:ObjectProperty>
+  <feo:Aggregation rdf:about="http://w3id.org/fair-eo#Micro">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#AggregationScheme"/>
+    <skos:prefLabel xml:lang="en">Micro</skos:prefLabel>
+    <skos:notation>Micro</skos:notation>
+  </feo:Aggregation>
+  <feo:InputModality rdf:about="http://w3id.org/fair-eo#SAR">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#InputModalityScheme"/>
+    <skos:prefLabel xml:lang="en">SAR</skos:prefLabel>
+    <skos:notation>SAR</skos:notation>
+  </feo:InputModality>
+  <owl:ObjectProperty rdf:about="http://www.w3.org/ns/sosa/observes">
+    <rdfs:label xml:lang="en">observes</rdfs:label>
+    <rdfs:domain rdf:resource="http://www.w3.org/ns/sosa/Sensor"/>
+    <rdfs:range rdf:resource="http://www.w3.org/ns/sosa/ObservableProperty"/>
+  </owl:ObjectProperty>
+  <feo:InputModality rdf:about="http://w3id.org/fair-eo#TextInput">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#InputModalityScheme"/>
+    <skos:prefLabel xml:lang="en">Text</skos:prefLabel>
+    <skos:notation>Text</skos:notation>
+  </feo:InputModality>
+  <feo:ModelType rdf:about="http://w3id.org/fair-eo#Foundation">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#ModelTypeScheme"/>
+    <skos:prefLabel xml:lang="en">Foundation</skos:prefLabel>
+    <skos:notation>Foundation</skos:notation>
+  </feo:ModelType>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#describedIn">
+    <rdfs:label xml:lang="en">described in</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#EODataset"/>
+    <rdfs:range rdf:resource="http://purl.org/spar/biro/BibliographicReference"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#hasNeck">
+    <rdfs:label xml:lang="en">has neck</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    <rdfs:comment xml:lang="en">Whether the method has a neck module (foundation-model specific).</rdfs:comment>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#endTime">
+    <rdfs:label xml:lang="en">end time (epoch ms)</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#long"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#pretrainedWeightsAvailable">
+    <rdfs:label xml:lang="en">pretrained weights available</rdfs:label>
+    <rdfs:domain rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </owl:DatatypeProperty>
+  <feo:DataSplit rdf:about="http://w3id.org/fair-eo#TestSplit">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#SplitScheme"/>
+    <skos:prefLabel xml:lang="en">Test</skos:prefLabel>
+    <skos:notation>test</skos:notation>
+  </feo:DataSplit>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#startTime">
+    <rdfs:label xml:lang="en">start time (epoch ms)</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#long"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasTask">
+    <rdfs:label xml:lang="en">has task</rdfs:label>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/Task"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://purl.org/ai4qc#anomaly">
+    <rdfs:label xml:lang="en">anomaly</rdfs:label>
+    <rdfs:range rdf:resource="http://purl.org/ai4qc#EO_anomaly"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://w3id.org/fair-eo#basedOnMethod">
+    <rdfs:label xml:lang="en">based on method</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+    <rdfs:range rdf:resource="http://w3id.org/fair-eo#Method"/>
+    <rdfs:comment xml:lang="en">Links the trained model produced by a run to its catalogued method/architecture.</rdfs:comment>
+  </owl:ObjectProperty>
+  <feo:ObjectScale rdf:about="http://w3id.org/fair-eo#MediumObjects">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#ObjectScaleScheme"/>
+    <skos:prefLabel xml:lang="en">Medium</skos:prefLabel>
+    <skos:notation>medium</skos:notation>
+  </feo:ObjectScale>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/realizes">
+    <rdfs:label xml:lang="en">realizes</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/MachineLearningModel"/>
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="http://w3id.org/fair-eo#pretrained">
+    <rdfs:label xml:lang="en">pretrained</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/Run"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://data.europa.eu/it6/hasRun">
+    <rdfs:label xml:lang="en">has run</rdfs:label>
+    <rdfs:domain rdf:resource="http://data.europa.eu/it6/RunCollection"/>
+    <rdfs:range rdf:resource="http://data.europa.eu/it6/Run"/>
+  </owl:ObjectProperty>
+  <feo:Aggregation rdf:about="http://w3id.org/fair-eo#Mean">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#AggregationScheme"/>
+    <skos:prefLabel xml:lang="en">Mean</skos:prefLabel>
+    <skos:notation>mean</skos:notation>
+  </feo:Aggregation>
+  <owl:Class rdf:about="http://purl.org/dc/terms/LicenseDocument">
+    <rdfs:label xml:lang="en">Licence Document</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/RunCollection">
+    <rdfs:label xml:lang="en">Run Collection</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#Method">
+    <rdfs:label xml:lang="en">Method</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/mls#Algorithm"/>
+    <rdfs:comment xml:lang="en">A catalogued ML method / model architecture as run in AiTLAS (the taxonomy 'Model' node). A trained it6:MachineLearningModel is feo:basedOnMethod a feo:Method.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://www.w3.org/ns/dcat#Dataset">
+    <rdfs:label xml:lang="en">Dataset</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#DataSplit">
+    <rdfs:subClassOf rdf:resource="http://data.europa.eu/it6/Split"/>
+    <rdfs:label xml:lang="en">Data Split</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#Aggregation">
+    <rdfs:label xml:lang="en">Aggregation</rdfs:label>
+    <rdfs:comment xml:lang="en">How a per-class metric is aggregated across classes.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/ai4qc#AI_MetricsInLiterature">
+    <rdfs:label xml:lang="en">Metrics in Literature</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/EstimationProcedure">
+    <rdfs:label xml:lang="en">Estimation Procedure</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/ai4qc#AI_TrainingDataset">
+    <rdfs:label xml:lang="en">AI Training Dataset</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://www.w3.org/ns/sosa/Platform">
+    <rdfs:label xml:lang="en">Platform</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Agent">
+    <rdfs:label xml:lang="en">Agent</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#EODataset">
+    <rdfs:label xml:lang="en">EO Dataset</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+    <rdfs:comment xml:lang="en">An Earth Observation dataset. Aligned (same_as in Fig.1) with AI4EU Dataset / OntoDM-core DM-dataset.</rdfs:comment>
+    <skos:closeMatch rdf:resource="http://ai4eu.example/Dataset"/>
+    <skos:closeMatch rdf:resource="http://ontodm.example/DM-dataset"/>
+    <owl:equivalentClass rdf:resource="http://purl.org/ai4qc#AI_EOTrainingDataset"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#EOImageDataset">
+    <rdfs:label xml:lang="en">EO Image Dataset</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://w3id.org/fair-eo#EODataset"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/ai4qc#AI_EOTrainingDataset"/>
+    <rdfs:comment xml:lang="en">An EO dataset consisting of imagery (classification / segmentation / detection).</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/ai4qc#AI_EOTask">
+    <rdfs:label xml:lang="en">AI EO Task</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/ai4qc#AI_Task"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#ResourceEstimate">
+    <rdfs:label xml:lang="en">Resource Estimate</rdfs:label>
+    <rdfs:comment xml:lang="en">Computational-cost estimates of a run (Green-AI accounting).</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/EvaluationMeasure">
+    <rdfs:label xml:lang="en">Evaluation Measure</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://data.europa.eu/it6/Measure"/>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://www.w3.org/ns/sosa/ObservableProperty">
+    <rdfs:label xml:lang="en">Observable Property</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/ai4qc#LiteratureMetric">
+    <rdfs:label xml:lang="en">Literature Metric</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/Task">
+    <rdfs:label xml:lang="en">Task</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#TargetOutput">
+    <rdfs:label xml:lang="en">Target Output</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://data.europa.eu/it6/Feature"/>
+    <rdfs:comment xml:lang="en">The feature a task predicts (orange in Diagram A).</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#ModelFamily">
+    <rdfs:label xml:lang="en">Model Family</rdfs:label>
+  </owl:Class>
+  <it6:TaskType rdf:about="http://w3id.org/fair-eo#Segmentation">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="http://w3id.org/fair-eo#TaskTypeScheme"/>
+    <skos:prefLabel xml:lang="en">Segmentation</skos:prefLabel>
+    <skos:notation>Segmentation</skos:notation>
+    <skos:altLabel xml:lang="en">instance segmentation</skos:altLabel>
+    <skos:altLabel xml:lang="en">panoptic segmentation</skos:altLabel>
+  </it6:TaskType>
+  <owl:Class rdf:about="http://purl.org/ai4qc#AI_EOTrainingDataset">
+    <rdfs:label xml:lang="en">AI EO Training Dataset</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://purl.org/ai4qc#AI_TrainingDataset"/>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#Checkpoint">
+    <rdfs:subClassOf rdf:resource="http://w3id.org/fair-eo#Artifact"/>
+    <rdfs:label xml:lang="en">Checkpoint</rdfs:label>
+    <rdfs:comment xml:lang="en">A saved checkpoint (best epoch) that training can resume from.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/ai4qc#EO_anomaly">
+    <rdfs:label xml:lang="en">EO anomaly</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://www.w3.org/ns/sosa/Sensor">
+    <rdfs:label xml:lang="en">Sensor</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#EOLabelSet">
+    <rdfs:label xml:lang="en">EO Label Set</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/ai4qc#AI_Labeling">
+    <rdfs:label xml:lang="en">Labeling</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/Measure">
+    <rdfs:label xml:lang="en">Measure</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/ParameterSetting">
+    <rdfs:label xml:lang="en">Parameter Setting</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#Architecture">
+    <rdfs:label xml:lang="en">Architecture</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/Library">
+    <rdfs:label xml:lang="en">Library</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/TaskType">
+    <rdfs:label xml:lang="en">Task Type</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/Feature">
+    <rdfs:label xml:lang="en">Feature</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#InputModality">
+    <rdfs:label xml:lang="en">Input Modality</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/Split">
+    <rdfs:label xml:lang="en">Split</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#LearningType">
+    <rdfs:label xml:lang="en">Learning Type</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/ai4qc#Band">
+    <rdfs:label xml:lang="en">Band</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/Run">
+    <rdfs:label xml:lang="en">Run</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/MachineLearningModel">
+    <rdfs:label xml:lang="en">Machine Learning Model</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/ai4qc#AI_class">
+    <rdfs:label xml:lang="en">AI class</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/spar/biro/BibliographicReference">
+    <rdfs:label xml:lang="en">Bibliographic Reference</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://www.w3.org/ns/dqv#QualityMeasurement">
+    <rdfs:label xml:lang="en">Quality Measurement</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/dqv#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/ai4qc#Statistic">
+    <rdfs:label xml:lang="en">Statistic</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://www.w3.org/ns/dcat#Distribution">
+    <rdfs:label xml:lang="en">Distribution</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/Flow">
+    <rdfs:label xml:lang="en">Flow</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/ai4qc#AI_Labeler">
+    <rdfs:label xml:lang="en">Labeler</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#EOLabel">
+    <rdfs:label xml:lang="en">EO Label</rdfs:label>
+    <skos:closeMatch rdf:resource="http://purl.org/ai4qc#AI_class"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#EvaluationResult">
+    <rdfs:label xml:lang="en">Evaluation Result</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/dqv#QualityMeasurement"/>
+    <rdfs:comment xml:lang="en">A single measured metric value for a run: base measure x aggregation x split (+ optional detection qualifiers).</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="http://purl.org/ai4qc#AI_Task">
+    <rdfs:label xml:lang="en">AI Task</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://purl.org/ai4qc#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://www.w3.org/ns/mls#Algorithm">
+    <rdfs:label xml:lang="en">Algorithm</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/mls#"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://data.europa.eu/it6/Parameter">
+    <rdfs:label xml:lang="en">Parameter</rdfs:label>
+    <rdfs:isDefinedBy rdf:resource="https://semiceu.github.io/MLDCAT-AP/releases/2.0.0/"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#ObjectScale">
+    <rdfs:label xml:lang="en">Object Scale</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#ModelType">
+    <rdfs:label xml:lang="en">Model Type</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="http://w3id.org/fair-eo#Artifact">
+    <rdfs:label xml:lang="en">Artifact</rdfs:label>
+    <rdfs:comment xml:lang="en">A file produced by a run (checkpoints, weights, event logs).</rdfs:comment>
+  </owl:Class>
+</rdf:RDF>

@@ -1,0 +1,109 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix feo:  <http://w3id.org/fair-eo#> .
+@prefix it6:  <http://data.europa.eu/it6/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+###############################################################################
+#  FAIR-EO SHACL shapes  (v0.2)
+#  Validate MLflow-derived run RDF before loading into the triple store.
+#
+#  Validate with (subclass checks need the ontology + RDFS inference):
+#     pyshacl -s fair-eo-shapes.ttl -e fair-eo.ttl -i rdfs runs.ttl
+#  or in Python:
+#     pyshacl.validate(data, shacl_graph=shapes, ont_graph=schema, inference="rdfs")
+###############################################################################
+
+feo:RunShape a sh:NodeShape ;
+    sh:targetClass it6:Run ;
+    sh:property [ sh:path feo:runId ;   sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:runName ; sh:datatype xsd:string ; sh:minCount 1 ] ;
+    sh:property [ sh:path feo:startTime ; sh:datatype xsd:long ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:endTime ;   sh:datatype xsd:long ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:maxEpochs ; sh:datatype xsd:integer ; sh:maxCount 1 ; sh:minInclusive 1 ] ;
+    sh:property [ sh:path feo:batchSize ; sh:datatype xsd:integer ; sh:maxCount 1 ; sh:minInclusive 1 ] ;
+    sh:property [ sh:path feo:learningRate ; sh:datatype xsd:double ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:pretrained ; sh:datatype xsd:boolean ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:bestEpoch ; sh:datatype xsd:integer ; sh:maxCount 1 ] ;
+    sh:property [ sh:path it6:hasTask ;  sh:class it6:Task ; sh:minCount 1 ] ;
+    sh:property [ sh:path it6:realizes ; sh:class it6:MachineLearningModel ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:onDataset ; sh:class dcat:Dataset ] ;
+    sh:property [ sh:path it6:hasUploader ; sh:class foaf:Agent ; sh:nodeKind sh:IRI ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:hasResourceEstimate ; sh:class feo:ResourceEstimate ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:hasEvaluationResult ; sh:class feo:EvaluationResult ; sh:minCount 1 ;
+                  sh:message "A run must carry at least one evaluation result." ] .
+
+feo:EvaluationResultShape a sh:NodeShape ;
+    sh:targetClass feo:EvaluationResult ;
+    sh:property [ sh:path feo:value ; sh:datatype xsd:double ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "Each evaluation result needs exactly one xsd:double value." ] ;
+    sh:property [ sh:path feo:hasMeasure ; sh:class it6:EvaluationMeasure ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "hasMeasure must point to one measure concept from the vocabulary." ] ;
+    sh:property [ sh:path feo:onSplit ; sh:class feo:DataSplit ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:hasAggregation ; sh:class feo:Aggregation ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:objectScale ; sh:class feo:ObjectScale ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:iouThreshold ; sh:datatype xsd:double ; sh:maxCount 1 ;
+                  sh:minInclusive 0.0 ; sh:maxInclusive 1.0 ] ;
+    sh:property [ sh:path feo:maxDetections ; sh:datatype xsd:integer ; sh:maxCount 1 ; sh:minInclusive 1 ] .
+
+feo:EOTaskShape a sh:NodeShape ;
+    sh:targetClass feo:EOTask ;
+    sh:property [ sh:path it6:hasTaskType ; sh:class it6:TaskType ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path it6:hasSourceData ; sh:class dcat:Dataset ; sh:maxCount 1 ] .
+
+feo:ModelShape a sh:NodeShape ;
+    sh:targetClass it6:MachineLearningModel ;
+    sh:property [ sh:path dct:title ; sh:datatype xsd:string ; sh:minCount 1 ;
+                  sh:message "MLDCAT-AP requires a model name (dct:title)." ] ;
+    sh:property [ sh:path feo:modelType ; sh:datatype xsd:string ; sh:maxCount 1 ] .
+
+feo:EODatasetShape a sh:NodeShape ;
+    sh:targetClass feo:EODataset ;
+    sh:property [ sh:path dct:title ; sh:datatype xsd:string ; sh:minCount 1 ] ;
+    sh:property [ sh:path feo:numberOfImages ; sh:datatype xsd:integer ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:imageSize ; sh:datatype xsd:string ; sh:maxCount 1 ] .
+
+feo:ResourceEstimateShape a sh:NodeShape ;
+    sh:targetClass feo:ResourceEstimate ;
+    sh:property [ sh:path feo:gflops ;  sh:datatype xsd:double ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:runTime ; sh:datatype xsd:double ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:flopsInputShape ; sh:datatype xsd:string ; sh:maxCount 1 ] .
+
+feo:ArtifactShape a sh:NodeShape ;
+    sh:targetClass feo:Artifact ;
+    sh:property [ sh:path feo:artifactPath ; sh:datatype xsd:string ; sh:minCount 1 ] .
+
+feo:MethodShape a sh:NodeShape ;
+    sh:targetClass feo:Method ;
+    sh:property [ sh:path dct:title ; sh:datatype xsd:string ; sh:minCount 1 ;
+                  sh:message "A method must have a name (dct:title)." ] ;
+    sh:property [ sh:path feo:modelCategory ; sh:class feo:ModelType ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:hasArchitecture ; sh:class feo:Architecture ] ;
+    sh:property [ sh:path feo:hasModelFamily ; sh:class feo:ModelFamily ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:hasLearningType ; sh:class feo:LearningType ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:supportsTaskType ; sh:class it6:TaskType ] ;
+    sh:property [ sh:path feo:acceptsInput ; sh:class feo:InputModality ] ;
+    sh:property [ sh:path feo:priority ; sh:datatype xsd:integer ; sh:maxCount 1 ; sh:minInclusive 1 ] ;
+    sh:property [ sh:path feo:pretrainedWeightsAvailable ; sh:datatype xsd:boolean ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:availableInAiTLAS ; sh:datatype xsd:boolean ; sh:maxCount 1 ] ;
+    sh:property [ sh:path feo:hasNeck ; sh:datatype xsd:boolean ; sh:maxCount 1 ] .
+
+# Optional: warn on runs whose trained model links to a method not in the catalogue.
+feo:ModelMethodLinkShape a sh:NodeShape ;
+    sh:targetClass it6:MachineLearningModel ;
+    sh:property [ sh:path feo:basedOnMethod ; sh:class feo:Method ; sh:maxCount 1 ;
+                  sh:severity sh:Warning ;
+                  sh:message "Trained model links to a method IRI that is not described in the catalogue." ] .
+
+@prefix ai4qc: <http://purl.org/ai4qc#> .
+feo:DatasetShape a sh:NodeShape ;
+    sh:targetClass ai4qc:AI_EOTrainingDataset ;
+    sh:property [ sh:path dct:title ; sh:minCount 1 ; sh:severity sh:Warning ;
+                  sh:message "Dataset referenced by a run but not in the AI4QC catalogue (no dct:title)." ] ;
+    sh:property [ sh:path ai4qc:numberOfClasses ; sh:datatype xsd:integer ; sh:maxCount 1 ; sh:severity sh:Warning ] ;
+    sh:property [ sh:path ai4qc:amountOfTrainingData ; sh:datatype xsd:integer ; sh:maxCount 1 ; sh:severity sh:Warning ] ;
+    sh:property [ sh:path ai4qc:band ; sh:class ai4qc:Band ] ;
+    sh:property [ sh:path ai4qc:has_class ; sh:class ai4qc:AI_class ] ;
+    sh:property [ sh:path ai4qc:has_task ; sh:class ai4qc:AI_Task ] .

@@ -1,0 +1,2302 @@
+@prefix : <http://w3id.org/fair-eo/id/method/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix feo: <http://w3id.org/fair-eo#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:a2mae a feo:Method ;
+    rdfs:label "A2-MAE" ;
+    dct:title "A2-MAE" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SatMAE> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/html/2406.08079v2> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:Segmentation .
+
+:alexnet a feo:Method ;
+    rdfs:label "AlexNet" ;
+    dct:title "AlexNet" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/pytorch/vision/blob/main/torchvision/models/alexnet.py> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/AlexNet> ;
+    feo:inAiTLASBenchmarkArena true ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf> ;
+    feo:supportsTaskType feo:Classification .
+
+:alexnetsppss a feo:Method ;
+    rdfs:label "AlexNet-SPP-SS" ;
+    dct:title "AlexNet-SPP-SS" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub false ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/AlexNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://www.mdpi.com/2072-4292/9/8/848> ;
+    feo:supportsTaskType feo:ObjectDetection .
+
+:alphaearth a feo:Method ;
+    rdfs:label "AlphaEarth" ;
+    dct:title "AlphaEarth" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Space_Time_Precision_STP> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2507.22291> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:anysat a feo:Method ;
+    rdfs:label "AnySat" ;
+    dct:title "AnySat" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/gastruc/AnySat> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/JEPA_ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Multi_Modal_SSL> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/OmniSat> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2412.14123> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:Segmentation .
+
+:attentionunet a feo:Method ;
+    rdfs:label "Attention U-Net" ;
+    dct:title "Attention U-Net" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/sfczekalski/attention_unet> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/U_Net> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1804.03999> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:bfm a feo:Method ;
+    rdfs:label "BFM" ;
+    dct:title "BFM" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/SSL_General> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/10531642> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:ObjectDetection,
+        feo:Segmentation .
+
+:bit a feo:Method ;
+    rdfs:label "BIT" ;
+    dct:title "BIT" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://huggingface.co/docs/transformers/en/model_doc/bit> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1912.11370> ;
+    feo:supportsTaskType feo:ChangeDetection .
+
+:caco a feo:Method ;
+    rdfs:label "CACo" ;
+    dct:title "CACo" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/utkarshmall13/CACo> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Contrastive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/MoCo> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://openaccess.thecvf.com/content/CVPR2023/html/Mall_Change-Aware_Sampling_and_Contrastive_Learning_for_Satellite_Images_CVPR_2023_paper.html> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:Segmentation .
+
+:cgnet a feo:Method ;
+    rdfs:label "CGNet" ;
+    dct:title "CGNet" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/wutianyiRosun/CGNet> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/VGG16> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1811.08201> ;
+    feo:supportsTaskType feo:ChangeDetection .
+
+:changeformerv6 a feo:Method ;
+    rdfs:label "ChangeFormerV6" ;
+    dct:title "ChangeFormerV6" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/wgcban/ChangeFormer> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Transformer> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2201.01293> ;
+    feo:supportsTaskType feo:ChangeDetection .
+
+:changevit a feo:Method ;
+    rdfs:label "ChangeViT" ;
+    dct:title "ChangeViT" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/zhuduowang/ChangeViT> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2406.12847> ;
+    feo:supportsTaskType feo:ChangeDetection .
+
+:clay a feo:Method ;
+    rdfs:label "Clay" ;
+    dct:title "Clay" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://clay-foundation.github.io/model/> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:ObjectDetection .
+
+:cnnrnn a feo:Method ;
+    rdfs:label "CNN-RNN" ;
+    dct:title "CNN-RNN" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/AmrMaghraby/CNN-RNN-A-Unified-Framework-for-Multi-label-Image-Classification> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/pdf/1604.04573> ;
+    feo:supportsTaskType feo:Classification .
+
+:convnext a feo:Method ;
+    rdfs:label "ConvNeXt" ;
+    dct:title "ConvNeXt" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/facebookresearch/ConvNeXt> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ConvNeXt> ;
+    feo:inAiTLASBenchmarkArena true ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2201.03545> ;
+    feo:supportsTaskType feo:Classification .
+
+:convnextv2 a feo:Method ;
+    rdfs:label "ConvNeXt V2" ;
+    dct:title "ConvNeXt V2" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://huggingface.co/docs/transformers/en/model_doc/convnextv2> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ConvNeXt> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2301.00808> ;
+    feo:supportsTaskType feo:Classification .
+
+:copernicusfm a feo:Method ;
+    rdfs:label "Copernicus-FM" ;
+    dct:title "Copernicus-FM" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/zhu-xlab/Copernicus-FM> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Neural_Plasticity_Inspired> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/DOFA> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2503.11849> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification .
+
+:croma a feo:Method ;
+    rdfs:label "CROMA" ;
+    dct:title "CROMA" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/antofuller/CROMA> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MIM_Contrastive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2311.00566> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:crossscalemae a feo:Method ;
+    rdfs:label "Cross-Scale MAE" ;
+    dct:title "Cross-Scale MAE" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/aicip/Cross-Scale-MAE> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SatMAE> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2401.15855> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:cspt a feo:Method ;
+    rdfs:label "CSPT" ;
+    dct:title "CSPT" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/ZhAnGToNG1/transfer_learning_cspt> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Knowledge_Transfer> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2207.03860> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:ObjectDetection .
+
+:cssm a feo:Method ;
+    rdfs:label "CSSM" ;
+    dct:title "CSSM" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/Elman295/CSSM> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/CNN> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/html/2504.11080v1> ;
+    feo:supportsTaskType feo:ChangeDetection .
+
+:ctxmim a feo:Method ;
+    rdfs:label "CtxMIM" ;
+    dct:title "CtxMIM" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Swim> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://dl.acm.org/doi/10.1145/3769084> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:deeplabv3 a feo:Method ;
+    rdfs:label "DeepLabV3" ;
+    dct:title "DeepLabV3" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://pytorch.org/hub/pytorch_vision_deeplabv3_resnet101/> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/DeepLab> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1706.05587> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:deeplabv3plus a feo:Method ;
+    rdfs:label "DeepLabV3+" ;
+    dct:title "DeepLabV3+" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/VainF/DeepLabV3Plus-Pytorch> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/DeepLab> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1802.02611> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:deit a feo:Method ;
+    rdfs:label "DeiT" ;
+    dct:title "DeiT" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://huggingface.co/docs/transformers/en/model_doc/deit> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2012.12877> ;
+    feo:supportsTaskType feo:Classification .
+
+:densenet161 a feo:Method ;
+    rdfs:label "DenseNet161" ;
+    dct:title "DenseNet161" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://docs.pytorch.org/vision/main/models/generated/torchvision.models.densenet161.html> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/DenseNet> ;
+    feo:inAiTLASBenchmarkArena true ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1608.06993> ;
+    feo:supportsTaskType feo:Classification .
+
+:dfssd a feo:Method ;
+    rdfs:label "DF-SSD" ;
+    dct:title "DF-SSD" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub false ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/DenseNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://www.researchgate.net/publication/339025176_DF-SSD_An_Improved_SSD_Object_Detection_Algorithm_Based_on_DenseNet_and_Feature_Fusion> ;
+    feo:supportsTaskType feo:ObjectDetection .
+
+:dinomc a feo:Method ;
+    rdfs:label "DINO-MC" ;
+    dct:title "DINO-MC" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/WennyXY/DINO-MC> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Contrastive_Self_Distillation> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/DINO> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2303.06670> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification .
+
+:dinomm a feo:Method ;
+    rdfs:label "DINO-MM" ;
+    dct:title "DINO-MM" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/zhu-xlab/DINO-MM> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Contrastive_Self_Distillation> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/DINO> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/9883983> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification .
+
+:dofa a feo:Method ;
+    rdfs:label "DOFA" ;
+    dct:title "DOFA" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/zhu-xlab/DOFA> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Neural_Plasticity_Inspired> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/DOFA> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2403.15356> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification .
+
+:earthpt a feo:Method ;
+    rdfs:label "EarthPT" ;
+    dct:title "EarthPT" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/aspiaspace/EarthPT> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Transformer> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2309.07207> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification .
+
+:efficientnetb0 a feo:Method ;
+    rdfs:label "EfficientNetB0" ;
+    dct:title "EfficientNetB0" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://huggingface.co/google/efficientnet-b0> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/EfficientNet> ;
+    feo:inAiTLASBenchmarkArena true ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1905.11946> ;
+    feo:supportsTaskType feo:Classification .
+
+:efficientnetunet a feo:Method ;
+    rdfs:label "EfficientNet-UNet" ;
+    dct:title "EfficientNet-UNet" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/he44/EfficientNet-UNet> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/EfficientNet>,
+        <http://w3id.org/fair-eo/vocab/architecture/U_Net> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:supportsTaskType feo:Segmentation .
+
+:efficientnetv2 a feo:Method ;
+    rdfs:label "EfficientNetV2" ;
+    dct:title "EfficientNetV2" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/google/automl/tree/master/efficientnetv2> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/EfficientNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2104.00298> ;
+    feo:supportsTaskType feo:Classification .
+
+:fasterrcnn a feo:Method ;
+    rdfs:label "Faster R-CNN" ;
+    dct:title "Faster R-CNN" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/shaoqingren/faster_rcnn> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/R_CNN> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1506.01497> ;
+    feo:supportsTaskType feo:ObjectDetection .
+
+:fcn a feo:Method ;
+    rdfs:label "FCN" ;
+    dct:title "FCN" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://docs.pytorch.org/vision/main/models/fcn.html> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1411.4038> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:fcos a feo:Method ;
+    rdfs:label "FCOS" ;
+    dct:title "FCOS" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/tianzhi0549/FCOS/> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1904.01355> ;
+    feo:supportsTaskType feo:ObjectDetection .
+
+:fgmae a feo:Method ;
+    rdfs:label "FG-MAE" ;
+    dct:title "FG-MAE" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/zhu-xlab/FGMAE> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SatMAE> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/10766851> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:fleximo a feo:Method ;
+    rdfs:label "FlexiMo" ;
+    dct:title "FlexiMo" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/11359569> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:fomo a feo:Method ;
+    rdfs:label "FoMo" ;
+    dct:title "FoMo" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/RolnickLab/FoMo-Bench> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Transformer> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Multi_Task> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ojs.aaai.org/index.php/AAAI/article/view/35002> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:fpn a feo:Method ;
+    rdfs:label "FPN" ;
+    dct:title "FPN" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://docs.pytorch.org/vision/main/generated/torchvision.ops.FeaturePyramidNetwork.html> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1612.03144> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:galileo a feo:Method ;
+    rdfs:label "Galileo" ;
+    dct:title "Galileo" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/nasaharvest/galileo> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2502.09356> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:Segmentation .
+
+:gassl a feo:Method ;
+    rdfs:label "GASSL" ;
+    dct:title "GASSL" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/sustainlab-group/geography-aware-ssl> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Contrastive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/MoCo> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://openaccess.thecvf.com/content/ICCV2021/html/Ayush_Geography-Aware_Self-Supervised_Learning_ICCV_2021_paper.html> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification .
+
+:geco a feo:Method ;
+    rdfs:label "GeCo" ;
+    dct:title "GeCo" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Contrastive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/MoCo> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/abstract/document/9869651> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:geokr a feo:Method ;
+    rdfs:label "GeoKR" ;
+    dct:title "GeoKR" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/flyakon/Geographical-Knowledge-driven-Representaion-Learning> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/SSL_General> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/abstract/document/9559903> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:gfm a feo:Method ;
+    rdfs:label "GFM" ;
+    dct:title "GFM" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/mmendiet/GFM> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Swim> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Continual_Pretraining> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/GFM> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/10376630> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:Segmentation .
+
+:googlenetinception a feo:Method ;
+    rdfs:label "GoogLeNet (Inception)" ;
+    dct:title "GoogLeNet (Inception)" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/conan7882/GoogLeNet-Inception/> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/GoogLeNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1409.4842> ;
+    feo:supportsTaskType feo:Classification .
+
+:hrnet a feo:Method ;
+    rdfs:label "HRNet" ;
+    dct:title "HRNet" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/HRNet> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/HRNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1908.07919> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:hydro a feo:Method ;
+    rdfs:label "Hydro" ;
+    dct:title "Hydro" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/isaaccorley/hydro-foundation-model> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Swim> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Segmentation .
+
+:hyperfree a feo:Method ;
+    rdfs:label "HyperFree" ;
+    dct:title "HyperFree" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/Jingtao-Li-CVer/HyperFree> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Spectral> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://rsidea.whu.edu.cn/HyperFree.pdf> ;
+    feo:pretrainedWeightsAvailable true .
+
+:hypersigma a feo:Method ;
+    rdfs:label "HyperSIGMA" ;
+    dct:title "HyperSIGMA" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/WHU-Sigma/HyperSIGMA> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Spectral> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2406.11519> ;
+    feo:pretrainedWeightsAvailable true .
+
+:hypersl a feo:Method ;
+    rdfs:label "HyperSL" ;
+    dct:title "HyperSL" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/kkweil/HyperSL> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Transformer> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Spectral> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/abstract/document/10981753> ;
+    feo:pretrainedWeightsAvailable true .
+
+:iaisimclr a feo:Method ;
+    rdfs:label "IaI-SimCLR" ;
+    dct:title "IaI-SimCLR" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/google-research/simclr> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Contrastive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/pdf/2002.05709> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification .
+
+:inceptiontime a feo:Method ;
+    rdfs:label "InceptionTime" ;
+    dct:title "InceptionTime" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/hfawaz/inceptiontime> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/AlexNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1909.04939> ;
+    feo:supportsTaskType feo:TimeSeries .
+
+:inceptionv4 a feo:Method ;
+    rdfs:label "Inception-v4" ;
+    dct:title "Inception-v4" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://huggingface.co/docs/timm/en/models/inception-v4> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/GoogLeNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1602.07261> ;
+    feo:supportsTaskType feo:Classification .
+
+:lemevit a feo:Method ;
+    rdfs:label "LeMeViT" ;
+    dct:title "LeMeViT" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/ViTAE-Transformer/LeMeViT/> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/SSL_General> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2405.09789> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:lightweightvgg16 a feo:Method ;
+    rdfs:label "Lightweight VGG16" ;
+    dct:title "Lightweight VGG16" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub false ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/VGG16> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/9463715/> ;
+    feo:supportsTaskType feo:Classification .
+
+:lightweightvits a feo:Method ;
+    rdfs:label "Lightweight ViTs" ;
+    dct:title "Lightweight ViTs" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/wangsr126/mae-lite> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2205.14443> ;
+    feo:supportsTaskType feo:Classification .
+
+:lstm a feo:Method ;
+    rdfs:label "LSTM" ;
+    dct:title "LSTM" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/sinha96/LSTM> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/RNN> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://www.mdpi.com/2673-2688/6/9/215> ;
+    feo:supportsTaskType feo:TimeSeries .
+
+:ma3e a feo:Method ;
+    rdfs:label "MA3E" ;
+    dct:title "MA3E" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/benesakitam/MA3E> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://link.springer.com/chapter/10.1007/978-3-031-73242-3_15> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:manet a feo:Method ;
+    rdfs:label "MAnet" ;
+    dct:title "MAnet" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/sstary/SSRS> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/MAnet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/html/2410.11160v1> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:maskrcnn a feo:Method ;
+    rdfs:label "Mask R-CNN" ;
+    dct:title "Mask R-CNN" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/facebookresearch/Detectron> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/R_CNN> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1703.06870> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:matter a feo:Method ;
+    rdfs:label "MATTER" ;
+    dct:title "MATTER" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/periakiva/MATTER> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/SSL_General> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://openaccess.thecvf.com/content/CVPR2022/html/Akiva_Self-Supervised_Material_and_Texture_Representation_Learning_for_Remote_Sensing_Tasks_CVPR_2022_paper.html> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:Segmentation .
+
+:mlpmixer a feo:Method ;
+    rdfs:label "MLPMixer" ;
+    dct:title "MLPMixer" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/jaketae/mlp-mixer> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/MLPMixer> ;
+    feo:inAiTLASBenchmarkArena true ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2105.01601> ;
+    feo:supportsTaskType feo:Classification .
+
+:mmearth a feo:Method ;
+    rdfs:label "MMEarth" ;
+    dct:title "MMEarth" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/vishalned/MMEarth-data> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ConvNeXt_V2> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Multi_Modal_SSL> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://link.springer.com/chapter/10.1007/978-3-031-73039-9_10> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:mobilenetv2 a feo:Method ;
+    rdfs:label "MobileNet V2" ;
+    dct:title "MobileNet V2" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://huggingface.co/docs/transformers/en/model_doc/mobilenet_v2> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/MobileNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1801.04381> ;
+    feo:supportsTaskType feo:Classification .
+
+:mobilenetv3 a feo:Method ;
+    rdfs:label "MobileNet V3" ;
+    dct:title "MobileNet V3" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://huggingface.co/docs/timm/en/models/mobilenet-v3> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/MobileNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1905.02244> ;
+    feo:supportsTaskType feo:Classification .
+
+:mobilenetv5 a feo:Method ;
+    rdfs:label "MobileNet V5" ;
+    dct:title "MobileNet V5" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://huggingface.co/timm/mobilenetv5_300m.gemma3n> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/MobileNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:supportsTaskType feo:Classification .
+
+:msgfm a feo:Method ;
+    rdfs:label "msGFM" ;
+    dct:title "msGFM" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/boranhan/Geospatial_Foundation_Models> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Swim> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Continual_Pretraining> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/GFM> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/10658014> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:msresnet a feo:Method ;
+    rdfs:label "MSResNet" ;
+    dct:title "MSResNet" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/Jack-bo1220/MSResNet-via-SSL> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://www.mdpi.com/2072-4292/13/16/3122#> ;
+    feo:supportsTaskType feo:Classification .
+
+:mtp a feo:Method ;
+    rdfs:label "MTP" ;
+    dct:title "MTP" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/ViTAE-Transformer/MTP> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/CNN_Transformer_Hybrid> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Multi_Task> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/10547536> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:nnunet a feo:Method ;
+    rdfs:label "nnU-Net" ;
+    dct:title "nnU-Net" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/mic-dkfz/nnunet> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/U_Net> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://www.nature.com/articles/s41592-020-01008-z> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:omnisat a feo:Method ;
+    rdfs:label "OmniSat" ;
+    dct:title "OmniSat" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/gastruc/OmniSat> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Transformer> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Multi_Modal_SSL> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/OmniSat> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://link.springer.com/chapter/10.1007/978-3-031-73390-1_24> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:omniscalecnn a feo:Method ;
+    rdfs:label "OmniScaleCNN" ;
+    dct:title "OmniScaleCNN" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/Wensi-Tang/OS-CNN> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/CNN> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2002.10061> ;
+    feo:supportsTaskType feo:Classification .
+
+:oreolefm a feo:Method ;
+    rdfs:label "OReole-FM" ;
+    dct:title "OReole-FM" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://dl.acm.org/doi/10.1145/3678717.3691292> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:panopticon a feo:Method ;
+    rdfs:label "Panopticon" ;
+    dct:title "Panopticon" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/Panopticon-FM/panopticon> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2503.10845> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:pievit a feo:Method ;
+    rdfs:label "PIEViT" ;
+    dct:title "PIEViT" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/SSL_General> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/10884596> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:pis a feo:Method ;
+    rdfs:label "PIS" ;
+    dct:title "PIS" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/ShawnAn-WHU/PIS> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet_Swim> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Contrastive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/abstract/document/10697182> ;
+    feo:pretrainedWeightsAvailable true .
+
+:presto a feo:Method ;
+    rdfs:label "Presto" ;
+    dct:title "Presto" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/nasaharvest/presto> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Transformer> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Time_Series_SSL> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2304.14065> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:Segmentation .
+
+:prithvi a feo:Method ;
+    rdfs:label "Prithvi" ;
+    dct:title "Prithvi" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-1.0-100M> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/SSL_General> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Prithvi> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2310.18660> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:Segmentation .
+
+:prithvieo20 a feo:Method ;
+    rdfs:label "Prithvi-EO-2.0" ;
+    dct:title "Prithvi-EO-2.0" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/NASA-IMPACT/Prithvi-EO-2.0> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/SSL_General> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Prithvi> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2412.02732> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:Segmentation .
+
+:pspnet a feo:Method ;
+    rdfs:label "PSPNet" ;
+    dct:title "PSPNet" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/hszhao/PSPNet> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1612.01105> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:resnest a feo:Method ;
+    rdfs:label "ResNeSt" ;
+    dct:title "ResNeSt" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/zhanghang1989/resnest> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2004.08955> ;
+    feo:supportsTaskType feo:Classification .
+
+:resnet152 a feo:Method ;
+    rdfs:label "ResNet152" ;
+    dct:title "ResNet152" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://huggingface.co/microsoft/resnet-152> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena true ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1512.03385> ;
+    feo:supportsTaskType feo:Classification .
+
+:resnet50 a feo:Method ;
+    rdfs:label "ResNet50" ;
+    dct:title "ResNet50" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/fchollet/deep-learning-models/blob/master/resnet50.py> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena true ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1512.03385> ;
+    feo:supportsTaskType feo:Classification .
+
+:resnext a feo:Method ;
+    rdfs:label "ResNeXt" ;
+    dct:title "ResNeXt" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/facebookresearch/resnext> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1611.05431> ;
+    feo:supportsTaskType feo:Classification .
+
+:retinanet a feo:Method ;
+    rdfs:label "RetinaNet" ;
+    dct:title "RetinaNet" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/facebookresearch/Detectron> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/R_CNN> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1708.02002> ;
+    feo:supportsTaskType feo:ObjectDetection .
+
+:ringmo a feo:Method ;
+    rdfs:label "RingMo" ;
+    dct:title "RingMo" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/comeony/RingMo> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/CNN_Transformer_Hybrid> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/RingMo> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/abstract/document/9844015> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:ringmoaerial a feo:Method ;
+    rdfs:label "RingMo-Aerial" ;
+    dct:title "RingMo-Aerial" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/CNN_Transformer_Hybrid> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Contrastive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/RingMo> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/11134807> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:ringmolite a feo:Method ;
+    rdfs:label "RingMo-lite" ;
+    dct:title "RingMo-lite" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/CNN_Transformer_Hybrid> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/RingMo> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/10424413> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:ringmosense a feo:Method ;
+    rdfs:label "RingMo-Sense" ;
+    dct:title "RingMo-Sense" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/CNN_Transformer_Hybrid> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/RingMo> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/abstract/document/10254320> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:Segmentation .
+
+:roma a feo:Method ;
+    rdfs:label "RoMA" ;
+    dct:title "RoMA" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/MiliLab/RoMA> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Mamba_SSM> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/SSL_General> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Mamba> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2503.10392> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:rsbyol a feo:Method ;
+    rdfs:label "RS-BYOL" ;
+    dct:title "RS-BYOL" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Contrastive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/MoCo> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/abstract/document/9880533> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:rsp a feo:Method ;
+    rdfs:label "RSP" ;
+    dct:title "RSP" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/ViTAE-Transformer/RSP> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/CNN_Transformer_Hybrid> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/SSL_General> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/abstract/document/9782149> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:rvsa a feo:Method ;
+    rdfs:label "RVSA" ;
+    dct:title "RVSA" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/ViTAE-Transformer/Remote-Sensing-RVSA> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/SSL_General> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/abstract/document/9956816> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:s2mae a feo:Method ;
+    rdfs:label "S2MAE" ;
+    dct:title "S2MAE" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Transformer> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SatMAE> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://openaccess.thecvf.com/content/CVPR2024/papers/Li_S2MAE_A_Spatial-Spectral_Pretraining_Foundation_Model_for_Spectral_Remote_Sensing_CVPR_2024_paper.pdf> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification .
+
+:sarjepa a feo:Method ;
+    rdfs:label "SAR-JEPA" ;
+    dct:title "SAR-JEPA" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/waterdisappear/SAR-JEPA> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Predictive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://www.sciencedirect.com/science/article/pii/S0924271624003514> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification .
+
+:satdifuser a feo:Method ;
+    rdfs:label "SatDiFuser" ;
+    dct:title "SatDiFuser" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/yurujaja/SatDiFuser> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Diffusion_Model> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Generative_Diffusion> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2503.07890> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:Segmentation .
+
+:satmae a feo:Method ;
+    rdfs:label "SatMAE" ;
+    dct:title "SatMAE" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/sustainlab-group/SatMAE> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SatMAE> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://proceedings.neurips.cc/paper_files/paper/2022/hash/01c561df365429f33fcd7a7faa44c985-Abstract-Conference.html> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification .
+
+:satmaeplusplus a feo:Method ;
+    rdfs:label "SatMAE++" ;
+    dct:title "SatMAE++" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/techmn/satmae_pp> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SatMAE> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/10657832> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification .
+
+:satmamba a feo:Method ;
+    rdfs:label "SatMamba" ;
+    dct:title "SatMamba" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/mdchuc/HRSFM> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Mamba_SSM> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/SSL_General> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Mamba> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2502.00435> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ObjectDetection,
+        feo:Segmentation .
+
+:satvisiontoa a feo:Method ;
+    rdfs:label "SatVision-TOA" ;
+    dct:title "SatVision-TOA" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://huggingface.co/nasa-cisto-data-science-group/satvision-toa-giant-patch8-window8-128> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Swim> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2411.17000> ;
+    feo:pretrainedWeightsAvailable true .
+
+:scalemae a feo:Method ;
+    rdfs:label "Scale-MAE" ;
+    dct:title "Scale-MAE" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/bair-climate-initiative/scale-mae> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SatMAE> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2212.14532> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification .
+
+:seco a feo:Method ;
+    rdfs:label "SeCo" ;
+    dct:title "SeCo" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/ServiceNow/seasonal-contrast> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Contrastive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/MoCo> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://openaccess.thecvf.com/content/ICCV2021/html/Manas_Seasonal_Contrast_Unsupervised_Pre-Training_From_Uncurated_Remote_Sensing_Data_ICCV_2021_paper.html> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification .
+
+:segformer a feo:Method ;
+    rdfs:label "SegFormer" ;
+    dct:title "SegFormer" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/NVlabs/SegFormer> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2105.15203> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:selectivemae a feo:Method ;
+    rdfs:label "SelectiveMAE" ;
+    dct:title "SelectiveMAE" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/MiliLab/SelectiveMAE> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SatMAE> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2406.11933> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Segmentation .
+
+:senpamae a feo:Method ;
+    rdfs:label "SenPa-MAE" ;
+    dct:title "SenPa-MAE" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/JonathanPrexl/SenPa-MAE> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SatMAE> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://link.springer.com/chapter/10.1007/978-3-031-85187-2_20> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection .
+
+:seresnet a feo:Method ;
+    rdfs:label "SE-ResNet" ;
+    dct:title "SE-ResNet" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://huggingface.co/docs/timm/en/models/se-resnet> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/pdf/1709.01507> ;
+    feo:supportsTaskType feo:Classification .
+
+:sgumlp a feo:Method ;
+    rdfs:label "SGU-MLP" ;
+    dct:title "SGU-MLP" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/aj1365/SGUMLP> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/MLPMixer> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2308.05235> ;
+    feo:supportsTaskType feo:Classification .
+
+:shallowcnnnet a feo:Method ;
+    rdfs:label "ShallowCNNNet" ;
+    dct:title "ShallowCNNNet" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/MJAHMADEE/Shallow-convolutional-neural-network-for-image-classification> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/CNN> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://link.springer.com/article/10.1007/s42452-019-1903-4> ;
+    feo:supportsTaskType feo:Classification .
+
+:siamcrnn a feo:Method ;
+    rdfs:label "SiamCRNN" ;
+    dct:title "SiamCRNN" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://www.vision.rwth-aachen.de/page/siamrcnn> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/CNN>,
+        <http://w3id.org/fair-eo/vocab/architecture/RNN> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1911.12836> ;
+    feo:supportsTaskType feo:ChangeDetection .
+
+:siameseunet a feo:Method ;
+    rdfs:label "Siamese U-Net" ;
+    dct:title "Siamese U-Net" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/Sw2chen/SiamUnet> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/U_Net> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://www.mdpi.com/1424-8220/23/23/9337> ;
+    feo:supportsTaskType feo:ChangeDetection .
+
+:skysense a feo:Method ;
+    rdfs:label "SkySense" ;
+    dct:title "SkySense" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/Jack-bo1220/SkySense> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Swim_Transformer_ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Multi_Modal_SSL> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SkySense> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://openaccess.thecvf.com/content/CVPR2024/html/Guo_SkySense_A_Multi-Modal_Remote_Sensing_Foundation_Model_Towards_Universal_Interpretation_CVPR_2024_paper.html> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:skysenseplusplus a feo:Method ;
+    rdfs:label "SkySense++" ;
+    dct:title "SkySense++" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/kang-wu/SkySensePlusPlus> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Multi_Modal_SSL> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SkySense> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://www.nature.com/articles/s42256-025-01078-8> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:skysensev2 a feo:Method ;
+    rdfs:label "SkySense V2" ;
+    dct:title "SkySense V2" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Transformer> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Multi_Modal_SSL> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SkySense> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2507.13812> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:softcon a feo:Method ;
+    rdfs:label "SoftCon" ;
+    dct:title "SoftCon" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/zhu-xlab/softcon> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet_ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Contrastive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/abstract/document/10726860> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification .
+
+:spectralearth a feo:Method ;
+    rdfs:label "SpectralEarth" ;
+    dct:title "SpectralEarth" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/AABNassim/spectral_earth> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Spectral> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/11045062> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:spectralgpt a feo:Method ;
+    rdfs:label "SpectralGPT" ;
+    dct:title "SpectralGPT" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/danfenghong/IEEE_TPAMI_SpectralGPT> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Generative_Autoregressive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Spectral> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/10490262> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:Segmentation .
+
+:ssd a feo:Method ;
+    rdfs:label "SSD" ;
+    dct:title "SSD" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/weiliu89/caffe/tree/ssd> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/VGG16> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1512.02325> ;
+    feo:supportsTaskType feo:ObjectDetection .
+
+:ssdlite a feo:Method ;
+    rdfs:label "SSDLite" ;
+    dct:title "SSDLite" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://docs.pytorch.org/vision/0.28/models/ssdlite.html> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/MobileNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1801.04381> ;
+    feo:supportsTaskType feo:ObjectDetection .
+
+:stanet a feo:Method ;
+    rdfs:label "STANet" ;
+    dct:title "STANet" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/justchenhao/STANet> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://www.mdpi.com/2072-4292/12/10/1662> ;
+    feo:supportsTaskType feo:ChangeDetection .
+
+:starrnn a feo:Method ;
+    rdfs:label "StarRNN" ;
+    dct:title "StarRNN" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/dl4sits/BreizhCrops> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/RNN> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1911.11033> ;
+    feo:supportsTaskType feo:TimeSeries .
+
+:swimdiff a feo:Method ;
+    rdfs:label "SwiMDiff" ;
+    dct:title "SwiMDiff" ;
+    feo:availableInAiTLAS false ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Swin_Transformer> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Contrastive> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/10453587> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification .
+
+:swintransformer a feo:Method ;
+    rdfs:label "Swin Transformer" ;
+    dct:title "Swin Transformer" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/microsoft/Swin-Transformer> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Swin_Transformer> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2103.14030> ;
+    feo:supportsTaskType feo:Classification .
+
+:swintransformerv2 a feo:Method ;
+    rdfs:label "Swin Transformer V2" ;
+    dct:title "Swin Transformer V2" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/microsoft/Swin-Transformer> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Swin_Transformer> ;
+    feo:inAiTLASBenchmarkArena true ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2111.09883> ;
+    feo:supportsTaskType feo:Classification .
+
+:tempcnn a feo:Method ;
+    rdfs:label "TempCNN" ;
+    dct:title "TempCNN" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/charlotte-pel/temporalCNN> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/CNN> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/html/1811.10166v2> ;
+    feo:supportsTaskType feo:TimeSeries .
+
+:terrafm a feo:Method ;
+    rdfs:label "TerraFM" ;
+    dct:title "TerraFM" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/mbzuai-oryx/TerraFM> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Multi_Modal_SSL> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2506.06281> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:Segmentation .
+
+:terramind a feo:Method ;
+    rdfs:label "TerraMind" ;
+    dct:title "TerraMind" ;
+    feo:availableInAiTLAS true ;
+    feo:codeURL <https://github.com/IBM/terramind> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Transformer> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2504.11171> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:Segmentation .
+
+:timo a feo:Method ;
+    rdfs:label "TiMo" ;
+    dct:title "TiMo" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/MiliLab/TiMo> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/Time_Series_SSL> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2505.08723> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:ChangeDetection,
+        feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:tinycd a feo:Method ;
+    rdfs:label "TinyCD" ;
+    dct:title "TinyCD" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/AndreaCodegoni/Tiny_model_4_CD> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/EfficientNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2207.13159> ;
+    feo:supportsTaskType feo:ChangeDetection .
+
+:tov a feo:Method ;
+    rdfs:label "TOV" ;
+    dct:title "TOV" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/GeoX-Lab/G-RSIM/tree/main/TOV_v1> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/SSL_General> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/Other> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://ieeexplore.ieee.org/abstract/document/10110958> ;
+    feo:pretrainedWeightsAvailable true ;
+    feo:supportsTaskType feo:Classification,
+        feo:ObjectDetection,
+        feo:Segmentation .
+
+:unet a feo:Method ;
+    rdfs:label "U-Net" ;
+    dct:title "U-Net" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/milesial/pytorch-unet> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/U_Net> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1505.04597> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:unetplusplus a feo:Method ;
+    rdfs:label "UNet++" ;
+    dct:title "UNet++" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/MrGiovanni/UNetPlusPlus> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/U_Net> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://pmc.ncbi.nlm.nih.gov/articles/PMC7329239/> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:unetsiamconc a feo:Method ;
+    rdfs:label "U-Net SiamConc" ;
+    dct:title "U-Net SiamConc" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/likyoo/change_detection.pytorch> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/U_Net> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://ieeexplore.ieee.org/document/10438490> ;
+    feo:supportsTaskType feo:ChangeDetection .
+
+:upernet a feo:Method ;
+    rdfs:label "UPerNet" ;
+    dct:title "UPerNet" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://github.com/CSAILVision/unifiedparsing> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ResNet> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1807.10221> ;
+    feo:supportsTaskType feo:Segmentation .
+
+:usat a feo:Method ;
+    rdfs:label "USat" ;
+    dct:title "USat" ;
+    feo:availableInAiTLAS false ;
+    feo:codeURL <https://github.com/stanfordmlgroup/USat> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:hasLearningType <http://w3id.org/fair-eo/vocab/learning/MiM> ;
+    feo:hasModelFamily <http://w3id.org/fair-eo/vocab/family/SatMAE> ;
+    feo:modelCategory feo:Foundation ;
+    feo:paperURL <https://arxiv.org/abs/2312.02199> ;
+    feo:pretrainedWeightsAvailable false ;
+    feo:supportsTaskType feo:Classification .
+
+:vgg16 a feo:Method ;
+    rdfs:label "VGG16" ;
+    dct:title "VGG16" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://github.com/minar09/VGG16-PyTorch> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/VGG16> ;
+    feo:inAiTLASBenchmarkArena true ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1409.1556> ;
+    feo:supportsTaskType feo:Classification .
+
+:vit a feo:Method ;
+    rdfs:label "ViT" ;
+    dct:title "ViT" ;
+    feo:availableInAiTLAS true ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision true ;
+    feo:codeURL <https://huggingface.co/docs/transformers/en/model_doc/vit> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/ViT> ;
+    feo:inAiTLASBenchmarkArena true ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/2010.11929> ;
+    feo:supportsTaskType feo:Classification .
+
+:xception a feo:Method ;
+    rdfs:label "Xception" ;
+    dct:title "Xception" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub true ;
+    feo:availableInTimm true ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://huggingface.co/docs/timm/models/xception> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/Xception> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1610.02357> ;
+    feo:supportsTaskType feo:Classification .
+
+:yolo11 a feo:Method ;
+    rdfs:label "YOLO11" ;
+    dct:title "YOLO11" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub false ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://huggingface.co/Ultralytics/YOLO11> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/YOLO> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/html/2410.17725v1> ;
+    feo:supportsTaskType feo:ObjectDetection .
+
+:yolov3 a feo:Method ;
+    rdfs:label "YOLOv3" ;
+    dct:title "YOLOv3" ;
+    feo:availableInAiTLAS false ;
+    feo:availableInGitHub false ;
+    feo:availableInTimm false ;
+    feo:availableInTorchvision false ;
+    feo:codeURL <https://pjreddie.com/yolo/> ;
+    feo:hasArchitecture <http://w3id.org/fair-eo/vocab/architecture/YOLO> ;
+    feo:inAiTLASBenchmarkArena false ;
+    feo:modelCategory feo:Traditional ;
+    feo:paperURL <https://arxiv.org/abs/1804.02767> ;
+    feo:supportsTaskType feo:ObjectDetection .
+
+<http://w3id.org/fair-eo/vocab/architecture/ConvNeXt_V2> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "ConvNeXt V2" ;
+    skos:prefLabel "ConvNeXt V2" .
+
+<http://w3id.org/fair-eo/vocab/architecture/Diffusion_Model> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "Diffusion Model" ;
+    skos:prefLabel "Diffusion Model" .
+
+<http://w3id.org/fair-eo/vocab/architecture/HRNet> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "HRNet" ;
+    skos:prefLabel "HRNet" .
+
+<http://w3id.org/fair-eo/vocab/architecture/JEPA_ViT> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "JEPA - ViT" ;
+    skos:prefLabel "JEPA - ViT" .
+
+<http://w3id.org/fair-eo/vocab/architecture/MAnet> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "MAnet" ;
+    skos:prefLabel "MAnet" .
+
+<http://w3id.org/fair-eo/vocab/architecture/ResNet_Swim> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "ResNet/Swim" ;
+    skos:prefLabel "ResNet/Swim" .
+
+<http://w3id.org/fair-eo/vocab/architecture/ResNet_ViT> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "ResNet/ViT" ;
+    skos:prefLabel "ResNet/ViT" .
+
+<http://w3id.org/fair-eo/vocab/architecture/Space_Time_Precision_STP> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "Space Time Precision (STP)" ;
+    skos:prefLabel "Space Time Precision (STP)" .
+
+<http://w3id.org/fair-eo/vocab/architecture/Swim_Transformer_ViT> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "Swim Transformer/ViT" ;
+    skos:prefLabel "Swim Transformer/ViT" .
+
+<http://w3id.org/fair-eo/vocab/architecture/Xception> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "Xception" ;
+    skos:prefLabel "Xception" .
+
+<http://w3id.org/fair-eo/vocab/learning/Generative_Autoregressive> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "Generative (Autoregressive)" ;
+    skos:prefLabel "Generative (Autoregressive)" .
+
+<http://w3id.org/fair-eo/vocab/learning/Generative_Diffusion> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "Generative (Diffusion)" ;
+    skos:prefLabel "Generative (Diffusion)" .
+
+<http://w3id.org/fair-eo/vocab/learning/Knowledge_Transfer> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "Knowledge Transfer" ;
+    skos:prefLabel "Knowledge Transfer" .
+
+<http://w3id.org/fair-eo/vocab/learning/MIM_Contrastive> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "MIM & Contrastive" ;
+    skos:prefLabel "MIM & Contrastive" .
+
+<http://w3id.org/fair-eo/vocab/learning/Predictive> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "Predictive" ;
+    skos:prefLabel "Predictive" .
+
+<http://w3id.org/fair-eo/vocab/architecture/ConvNeXt> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "ConvNeXt" ;
+    skos:prefLabel "ConvNeXt" .
+
+<http://w3id.org/fair-eo/vocab/architecture/DeepLab> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "DeepLab" ;
+    skos:prefLabel "DeepLab" .
+
+<http://w3id.org/fair-eo/vocab/architecture/DenseNet> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "DenseNet" ;
+    skos:prefLabel "DenseNet" .
+
+<http://w3id.org/fair-eo/vocab/architecture/GoogLeNet> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "GoogLeNet" ;
+    skos:prefLabel "GoogLeNet" .
+
+<http://w3id.org/fair-eo/vocab/architecture/MLPMixer> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "MLPMixer" ;
+    skos:prefLabel "MLPMixer" .
+
+<http://w3id.org/fair-eo/vocab/architecture/Mamba_SSM> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "Mamba (SSM)" ;
+    skos:prefLabel "Mamba (SSM)" .
+
+<http://w3id.org/fair-eo/vocab/architecture/YOLO> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "YOLO" ;
+    skos:prefLabel "YOLO" .
+
+<http://w3id.org/fair-eo/vocab/family/DINO> a feo:ModelFamily,
+        skos:Concept ;
+    skos:inScheme feo:ModelFamilyScheme ;
+    skos:notation "DINO" ;
+    skos:prefLabel "DINO" .
+
+<http://w3id.org/fair-eo/vocab/family/DOFA> a feo:ModelFamily,
+        skos:Concept ;
+    skos:inScheme feo:ModelFamilyScheme ;
+    skos:notation "DOFA" ;
+    skos:prefLabel "DOFA" .
+
+<http://w3id.org/fair-eo/vocab/family/GFM> a feo:ModelFamily,
+        skos:Concept ;
+    skos:inScheme feo:ModelFamilyScheme ;
+    skos:notation "GFM" ;
+    skos:prefLabel "GFM" .
+
+<http://w3id.org/fair-eo/vocab/family/Mamba> a feo:ModelFamily,
+        skos:Concept ;
+    skos:inScheme feo:ModelFamilyScheme ;
+    skos:notation "Mamba" ;
+    skos:prefLabel "Mamba" .
+
+<http://w3id.org/fair-eo/vocab/family/OmniSat> a feo:ModelFamily,
+        skos:Concept ;
+    skos:inScheme feo:ModelFamilyScheme ;
+    skos:notation "OmniSat" ;
+    skos:prefLabel "OmniSat" .
+
+<http://w3id.org/fair-eo/vocab/family/Prithvi> a feo:ModelFamily,
+        skos:Concept ;
+    skos:inScheme feo:ModelFamilyScheme ;
+    skos:notation "Prithvi" ;
+    skos:prefLabel "Prithvi" .
+
+<http://w3id.org/fair-eo/vocab/learning/Continual_Pretraining> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "Continual Pretraining" ;
+    skos:prefLabel "Continual Pretraining" .
+
+<http://w3id.org/fair-eo/vocab/learning/Contrastive_Self_Distillation> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "Contrastive / Self-Distillation" ;
+    skos:prefLabel "Contrastive / Self-Distillation" .
+
+<http://w3id.org/fair-eo/vocab/learning/Multi_Task> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "Multi-Task" ;
+    skos:prefLabel "Multi-Task" .
+
+<http://w3id.org/fair-eo/vocab/learning/Neural_Plasticity_Inspired> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "Neural Plasticity-Inspired" ;
+    skos:prefLabel "Neural Plasticity-Inspired" .
+
+<http://w3id.org/fair-eo/vocab/learning/Time_Series_SSL> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "Time-Series SSL" ;
+    skos:prefLabel "Time-Series SSL" .
+
+<http://w3id.org/fair-eo/vocab/architecture/AlexNet> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "AlexNet" ;
+    skos:prefLabel "AlexNet" .
+
+<http://w3id.org/fair-eo/vocab/architecture/RNN> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "RNN" ;
+    skos:prefLabel "RNN" .
+
+<http://w3id.org/fair-eo/vocab/architecture/R_CNN> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "R-CNN" ;
+    skos:prefLabel "R-CNN" .
+
+<http://w3id.org/fair-eo/vocab/architecture/Swin_Transformer> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "Swin Transformer" ;
+    skos:prefLabel "Swin Transformer" .
+
+<http://w3id.org/fair-eo/vocab/family/SkySense> a feo:ModelFamily,
+        skos:Concept ;
+    skos:inScheme feo:ModelFamilyScheme ;
+    skos:notation "SkySense" ;
+    skos:prefLabel "SkySense" .
+
+<http://w3id.org/fair-eo/vocab/architecture/EfficientNet> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "EfficientNet" ;
+    skos:prefLabel "EfficientNet" .
+
+<http://w3id.org/fair-eo/vocab/architecture/MobileNet> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "MobileNet" ;
+    skos:prefLabel "MobileNet" .
+
+<http://w3id.org/fair-eo/vocab/architecture/VGG16> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "VGG16" ;
+    skos:prefLabel "VGG16" .
+
+<http://w3id.org/fair-eo/vocab/family/RingMo> a feo:ModelFamily,
+        skos:Concept ;
+    skos:inScheme feo:ModelFamilyScheme ;
+    skos:notation "RingMo" ;
+    skos:prefLabel "RingMo" .
+
+<http://w3id.org/fair-eo/vocab/architecture/CNN> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "CNN" ;
+    skos:prefLabel "CNN" .
+
+<http://w3id.org/fair-eo/vocab/architecture/Swim> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "Swim" ;
+    skos:prefLabel "Swim" .
+
+<http://w3id.org/fair-eo/vocab/family/MoCo> a feo:ModelFamily,
+        skos:Concept ;
+    skos:inScheme feo:ModelFamilyScheme ;
+    skos:notation "MoCo" ;
+    skos:prefLabel "MoCo" .
+
+<http://w3id.org/fair-eo/vocab/family/Spectral> a feo:ModelFamily,
+        skos:Concept ;
+    skos:inScheme feo:ModelFamilyScheme ;
+    skos:notation "Spectral" ;
+    skos:prefLabel "Spectral" .
+
+<http://w3id.org/fair-eo/vocab/architecture/CNN_Transformer_Hybrid> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "CNN-Transformer Hybrid" ;
+    skos:prefLabel "CNN-Transformer Hybrid" .
+
+<http://w3id.org/fair-eo/vocab/architecture/U_Net> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "U-Net" ;
+    skos:prefLabel "U-Net" .
+
+<http://w3id.org/fair-eo/vocab/learning/Multi_Modal_SSL> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "Multi-Modal SSL" ;
+    skos:prefLabel "Multi-Modal SSL" .
+
+<http://w3id.org/fair-eo/vocab/architecture/Transformer> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "Transformer" ;
+    skos:prefLabel "Transformer" .
+
+<http://w3id.org/fair-eo/vocab/family/SatMAE> a feo:ModelFamily,
+        skos:Concept ;
+    skos:inScheme feo:ModelFamilyScheme ;
+    skos:notation "SatMAE" ;
+    skos:prefLabel "SatMAE" .
+
+<http://w3id.org/fair-eo/vocab/learning/Contrastive> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "Contrastive" ;
+    skos:prefLabel "Contrastive" .
+
+<http://w3id.org/fair-eo/vocab/learning/SSL_General> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "SSL (General)" ;
+    skos:prefLabel "SSL (General)" .
+
+<http://w3id.org/fair-eo/vocab/learning/MiM> a feo:LearningType,
+        skos:Concept ;
+    skos:inScheme feo:LearningTypeScheme ;
+    skos:notation "MiM" ;
+    skos:prefLabel "MiM" .
+
+<http://w3id.org/fair-eo/vocab/architecture/ResNet> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "ResNet" ;
+    skos:prefLabel "ResNet" .
+
+<http://w3id.org/fair-eo/vocab/family/Other> a feo:ModelFamily,
+        skos:Concept ;
+    skos:inScheme feo:ModelFamilyScheme ;
+    skos:notation "Other" ;
+    skos:prefLabel "Other" .
+
+<http://w3id.org/fair-eo/vocab/architecture/ViT> a feo:Architecture,
+        skos:Concept ;
+    skos:inScheme feo:ArchitectureScheme ;
+    skos:notation "ViT" ;
+    skos:prefLabel "ViT" .
+
