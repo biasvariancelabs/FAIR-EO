@@ -25433,9 +25433,9 @@
             rdfs:label "basketball field" ;
             dct:identifier 2 ] ;
     ai4qc:has_task [ a ai4qc:AI_EOTask ;
-            it6:hasTaskType feo:MulticlassClassification ;
-            ai4qc:taskType "multiclass classification" ;
-            dct:description "Multiclass classification with each image assigned to a class label." ;
+            it6:hasTaskType feo:MultilabelClassification ;
+            ai4qc:taskType "multilabel classification" ;
+            dct:description "Multilabel classification with one or more classes assigned to each image." ;
             dct:identifier "multiscene-AItask" ] ;
     ai4qc:image_size "512 x 512" ;
     ai4qc:labeling [ a ai4qc:AI_Labeling ;
